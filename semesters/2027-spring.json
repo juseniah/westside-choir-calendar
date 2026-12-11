@@ -118,13 +118,12 @@
   },
   {
     "id": "2027-spring-2027-05-10",
-    "title": "Westside Choir – Rehearsal (tentative)",
+    "title": "Westside Choir – Dress Rehearsal",
     "date": "2027-05-10",
     "start": "18:30",
     "end": "21:30",
-    "location": "Location to be confirmed",
-    "public": false,
-    "note": "Projected schedule; subject to confirmation."
+    "location": "Samper Recital Hall, Cabrillo College, Aptos, CA",
+    "public": false
   },
   {
     "id": "2027-spring-2027-05-17",
@@ -132,7 +131,6 @@
     "date": "2027-05-17",
     "start": "20:00",
     "location": "Samper Recital Hall, Cabrillo College, Aptos, CA",
-    "public": true,
-    "note": "Concert date confirmed; time and venue assumed from prior concerts."
+    "public": true
   }
 ]
