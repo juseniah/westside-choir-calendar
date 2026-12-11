@@ -1,0 +1,427 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Westside Choir//Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Westside Choir
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-spring-first@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270125T183000
+DTEND;TZID=America/Los_Angeles:20270125T213000
+SUMMARY:Westside Choir – First Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-02-01@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270201T183000
+DTEND;TZID=America/Los_Angeles:20270201T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-02-08@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270208T183000
+DTEND;TZID=America/Los_Angeles:20270208T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-02-22@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270222T183000
+DTEND;TZID=America/Los_Angeles:20270222T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-03-01@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270301T183000
+DTEND;TZID=America/Los_Angeles:20270301T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-03-08@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270308T183000
+DTEND;TZID=America/Los_Angeles:20270308T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-03-15@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270315T183000
+DTEND;TZID=America/Los_Angeles:20270315T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-03-29@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270329T183000
+DTEND;TZID=America/Los_Angeles:20270329T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-04-05@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270405T183000
+DTEND;TZID=America/Los_Angeles:20270405T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-04-12@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270412T183000
+DTEND;TZID=America/Los_Angeles:20270412T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-04-19@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270419T183000
+DTEND;TZID=America/Los_Angeles:20270419T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-04-26@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270426T183000
+DTEND;TZID=America/Los_Angeles:20270426T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-05-03@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270503T183000
+DTEND;TZID=America/Los_Angeles:20270503T213000
+SUMMARY:Westside Choir – Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-05-10@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270510T183000
+DTEND;TZID=America/Los_Angeles:20270510T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:Location to be confirmed
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-spring-2027-05-17@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270517T200000
+SUMMARY:Westside Choir – Spring Concert
+LOCATION:Samper Recital Hall\, Cabrillo College\, Aptos\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-first@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270823T183000
+DTEND;TZID=America/Los_Angeles:20270823T213000
+SUMMARY:Westside Choir – First Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-08-30@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270830T183000
+DTEND;TZID=America/Los_Angeles:20270830T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-09-13@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270913T183000
+DTEND;TZID=America/Los_Angeles:20270913T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-09-20@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270920T183000
+DTEND;TZID=America/Los_Angeles:20270920T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-09-27@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20270927T183000
+DTEND;TZID=America/Los_Angeles:20270927T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-10-04@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271004T183000
+DTEND;TZID=America/Los_Angeles:20271004T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-10-11@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271011T183000
+DTEND;TZID=America/Los_Angeles:20271011T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-10-18@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271018T183000
+DTEND;TZID=America/Los_Angeles:20271018T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-10-25@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271025T183000
+DTEND;TZID=America/Los_Angeles:20271025T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-11-01@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271101T183000
+DTEND;TZID=America/Los_Angeles:20271101T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-11-08@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271108T183000
+DTEND;TZID=America/Los_Angeles:20271108T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-11-15@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271115T183000
+DTEND;TZID=America/Los_Angeles:20271115T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-11-22@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271122T183000
+DTEND;TZID=America/Los_Angeles:20271122T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-11-29@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271129T183000
+DTEND;TZID=America/Los_Angeles:20271129T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-fall-2027-12-06@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20271206T183000
+DTEND;TZID=America/Los_Angeles:20271206T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-first@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280124T183000
+DTEND;TZID=America/Los_Angeles:20280124T213000
+SUMMARY:Westside Choir – First Rehearsal
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-01-31@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280131T183000
+DTEND;TZID=America/Los_Angeles:20280131T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-02-07@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280207T183000
+DTEND;TZID=America/Los_Angeles:20280207T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-02-14@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280214T183000
+DTEND;TZID=America/Los_Angeles:20280214T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-02-28@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280228T183000
+DTEND;TZID=America/Los_Angeles:20280228T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-03-06@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280306T183000
+DTEND;TZID=America/Los_Angeles:20280306T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-03-13@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280313T183000
+DTEND;TZID=America/Los_Angeles:20280313T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-03-27@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280327T183000
+DTEND;TZID=America/Los_Angeles:20280327T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-04-03@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280403T183000
+DTEND;TZID=America/Los_Angeles:20280403T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-04-10@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280410T183000
+DTEND;TZID=America/Los_Angeles:20280410T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-04-17@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280417T183000
+DTEND;TZID=America/Los_Angeles:20280417T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-04-24@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280424T183000
+DTEND;TZID=America/Los_Angeles:20280424T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-05-01@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280501T183000
+DTEND;TZID=America/Los_Angeles:20280501T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-05-08@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280508T183000
+DTEND;TZID=America/Los_Angeles:20280508T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-spring-2028-05-15@westsidechoir.org
+DTSTAMP:20261211T052222Z
+DTSTART;TZID=America/Los_Angeles:20280515T183000
+DTEND;TZID=America/Los_Angeles:20280515T213000
+SUMMARY:Westside Choir – Rehearsal (tentative)
+LOCATION:United Methodist Church\, 250 California St\, Santa Cruz\, CA
+URL:https://westsidechoir.org
+END:VEVENT
+END:VCALENDAR

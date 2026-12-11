@@ -1,0 +1,441 @@
+{
+  "timezone": "America/Los_Angeles",
+  "events": [
+    {
+      "id": "2027-spring-first",
+      "title": "Westside Choir – First Rehearsal",
+      "date": "2027-01-25",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-02-01",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-02-01",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-02-08",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-02-08",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-02-22",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-02-22",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-03-01",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-03-01",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-03-08",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-03-08",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-03-15",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-03-15",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-03-29",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-03-29",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-04-05",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-04-05",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-04-12",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-04-12",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-04-19",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-04-19",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-04-26",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-04-26",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-05-03",
+      "title": "Westside Choir – Rehearsal",
+      "date": "2027-05-03",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false
+    },
+    {
+      "id": "2027-spring-2027-05-10",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-05-10",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "Location to be confirmed",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-spring-2027-05-17",
+      "title": "Westside Choir – Spring Concert",
+      "date": "2027-05-17",
+      "start": "20:00",
+      "location": "Samper Recital Hall, Cabrillo College, Aptos, CA",
+      "public": true,
+      "note": "Concert date confirmed; time and venue assumed from prior concerts."
+    },
+    {
+      "id": "2027-fall-first",
+      "title": "Westside Choir – First Rehearsal",
+      "date": "2027-08-23",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-08-30",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-08-30",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-09-13",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-09-13",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-09-20",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-09-20",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-09-27",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-09-27",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-10-04",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-10-04",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-10-11",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-10-11",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-10-18",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-10-18",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-10-25",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-10-25",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-11-01",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-11-01",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-11-08",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-11-08",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-11-15",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-11-15",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-11-22",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-11-22",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-11-29",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-11-29",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2027-fall-2027-12-06",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2027-12-06",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-first",
+      "title": "Westside Choir – First Rehearsal",
+      "date": "2028-01-24",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-01-31",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-01-31",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-02-07",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-02-07",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-02-14",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-02-14",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-02-28",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-02-28",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-03-06",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-03-06",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-03-13",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-03-13",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-03-27",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-03-27",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-04-03",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-04-03",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-04-10",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-04-10",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-04-17",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-04-17",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-04-24",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-04-24",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-05-01",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-05-01",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-05-08",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-05-08",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    },
+    {
+      "id": "2028-spring-2028-05-15",
+      "title": "Westside Choir – Rehearsal (tentative)",
+      "date": "2028-05-15",
+      "start": "18:30",
+      "end": "21:30",
+      "location": "United Methodist Church, 250 California St, Santa Cruz, CA",
+      "public": false,
+      "note": "Projected schedule; subject to confirmation."
+    }
+  ]
+}
