@@ -1,0 +1,8 @@
+{
+  "name": "westside-choir-calendar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node --experimental-strip-types src/generate.ts"
+  }
+}
