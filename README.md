@@ -36,7 +36,9 @@ Optional fields:
 
 ### Tentative dates
 
-Rehearsal dates are set by the college and are firm, so rehearsals are never marked tentative. Dress rehearsal and concert dates usually aren't set until spring for the following school year. Add a dress rehearsal or concert with `"tentative": true` until its date is set, then remove the flag. Tentative events are published with `STATUS:TENTATIVE`. westsidechoir.org hides tentative concerts from Upcoming Events and labels them Tentative in its schedule.
+Rehearsal dates are set by the college and are firm, so rehearsals are never marked tentative.
+
+Don't add a dress rehearsal or concert until its date has actually been planned, and never add a guessed date. These dates are usually planned in the spring for the following school year. Once a date is planned but not final, add the event with `"tentative": true`, and remove the flag when the date is confirmed. Subscribed calendars then show the event as tentative (`STATUS:TENTATIVE`), and westsidechoir.org leaves it out of Upcoming Events and labels it Tentative in the schedule.
 
 ### Generating the feeds
 
