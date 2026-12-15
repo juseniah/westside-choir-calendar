@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 
-type Event = { id: string; title: string; date: string; start: string; end?: string; location: string; public: boolean }
+type Event = { id: string; title: string; date: string; start: string; end?: string; location: string; public: boolean; tentative?: boolean; note?: string }
 const events: Event[] = readdirSync('semesters').filter(f => f.endsWith('.json')).flatMap(f => JSON.parse(readFileSync('semesters/' + f, 'utf8')))
 events.sort((a,b) => (a.date+a.start).localeCompare(b.date+b.start))
 if (new Set(events.map(e => e.id)).size !== events.length) throw new Error('Duplicate event ID')
@@ -22,7 +22,9 @@ function publish(name: string, selected: Event[], title: string) {
   for (const e of selected) {
     lines.push('BEGIN:VEVENT','UID:'+e.id+'@westsidechoir.org','DTSTAMP:'+stamp,'DTSTART;TZID=America/Los_Angeles:'+local(e.date,e.start))
     if (e.end) lines.push('DTEND;TZID=America/Los_Angeles:'+local(e.date,e.end))
-    lines.push('SUMMARY:'+escape(e.title),'LOCATION:'+escape(e.location),'URL:https://westsidechoir.org','END:VEVENT')
+    lines.push('SUMMARY:'+escape(e.title),'LOCATION:'+escape(e.location),'STATUS:'+(e.tentative ? 'TENTATIVE' : 'CONFIRMED'))
+    if (e.note) lines.push('DESCRIPTION:'+escape(e.note))
+    lines.push('URL:https://westsidechoir.org','END:VEVENT')
   }
   writeFileSync(name, [...lines,'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n')
 }
