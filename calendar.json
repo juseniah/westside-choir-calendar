@@ -133,7 +133,17 @@
       "date": "2027-05-17",
       "start": "20:00",
       "location": "Samper Recital Hall, Cabrillo College, Aptos, CA",
-      "public": true
+      "public": true,
+      "tickets": [
+        {
+          "type": "General",
+          "price": "$15"
+        },
+        {
+          "type": "Students & Seniors (65+)",
+          "price": "$12"
+        }
+      ]
     },
     {
       "id": "2027-fall-first",
