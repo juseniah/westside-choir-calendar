@@ -24,6 +24,16 @@ Each event carries `STATUS:TENTATIVE` or `STATUS:CONFIRMED`, and its `note` (if 
 
 Fetch https://raw.githubusercontent.com/juseniah/westside-choir-calendar/main/calendar.json and filter `events` by `public` for public performances. Dates and times are local to America/Los_Angeles. westsidechoir.org reads this file at runtime for its Upcoming Events and semester schedule.
 
+## Choir admin app
+
+[westside-admin](https://github.com/juseniah/westside-admin) also reads `calendar.json`. The director opens a semester there, compares it with this calendar, and saves the changes they choose. Nothing in the app changes until they do, and the app never writes to this repository.
+
+What it relies on:
+
+- **`id`:** a session follows its event by `id`. If the `id` changes, the reschedule looks like one session removed and another added.
+- **`title`:** a title with "dress rehearsal" or "rehearsal" in it sets the session type. Otherwise, a `public` event, or a title with a word like "concert" in it, is a concert. The app refuses the whole file if it can't tell what an event is.
+- **`tentative`:** the app lists tentative events but doesn't add them.
+
 ## Maintenance
 
 Edit the JSON files in `semesters/`. Each event has a stable `id`, `title`, `date` (YYYY-MM-DD), `start` (HH:mm), optional `end`, `location`, and `public` boolean. Keep IDs stable when rescheduling. Do not include private student information.
